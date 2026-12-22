@@ -23,7 +23,8 @@
     "LiF-x/ClientAutoloader"
   ],
   "incompatibleWith": [
-    "LiF-x/Knool-Pack"
+    "LiF-x/Knool-Pack",
+    "LiF-x/LiFx-MegaPack"
   ],
   "loadOrderHint": 300,
   "loadOrderNote": "Content mod: registers new object types, so it loads after the framework and after plain behavioural mods.",
