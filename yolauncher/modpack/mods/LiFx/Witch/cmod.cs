@@ -16,8 +16,15 @@ if (!isObject(LiFxWitch))
 package LiFxWitch
 {
   function LiFxWitch::setup() {
+    LiFx::registerCallback($LiFx::hooks::onDatablockLoad, RegisterCarryImages, LiFxWitch);
     LiFx::registerCallback($LiFx::hooks::onDatablockLoad, RegisterDatablock, LiFxWitch);
     LiFx::registerCallback($LiFx::hooks::onMaterialsLoad, RegisterMaterials, LiFxWitch);
+  }
+  // Movable object types' carried-object images, declared without ids so they stay out of
+  // the client's shared 40-id range (976-1015). Generated: see carryImages.cs.
+  function LiFxWitch::RegisterCarryImages()
+  {
+    LiFx::loadRecursivelyInFolder("yolauncher/modpack/mods/LiFx/Witch", "carryImages.cs");
   }
 
   function LiFxWitch::RegisterDatablock() {
