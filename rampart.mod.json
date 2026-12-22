@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "LiFxWitch",
   "name": "LiFxWitch",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "Witches from MMO introduced to LiF:YO using grouse.",
   "authors": [
     "Warped Ibun",
@@ -21,6 +21,10 @@
   "dependencies": [
     "LiF-x/ServerAutoloader",
     "LiF-x/ClientAutoloader"
+  ],
+  "incompatibleWith": [
+    "LiF-x/Knool-Pack",
+    "LiF-x/LiFx-MegaPack"
   ],
   "loadOrderHint": 300,
   "loadOrderNote": "Content mod: registers new object types, so it loads after the framework and after plain behavioural mods.",
